@@ -36,7 +36,9 @@ LocalHashAnalyser/
 │   ├── HashFile.java          # Buffered dual-hash calculation engine
 │   └── MagicByteDetector.java # Binary signature verification logic
 ├── samples/                   # Test directory for benign and spoofed files
-└── assets/                    # Screenshots for documentation
+assets/                    # Screenshots for documentation
+LICENSE
+README.md
 ```
 
 ---
